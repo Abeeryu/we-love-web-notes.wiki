@@ -48,7 +48,7 @@ https://github.com/Ronabundy1/the-client-website/wiki
 https://github.com/Ronabundy1/the-client-website/wiki/Ontwerpen
 
 ***
-## 2. Robby
+## 2. 
 
 ### Html:
 
