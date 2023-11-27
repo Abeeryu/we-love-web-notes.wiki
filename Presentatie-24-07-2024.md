@@ -1,5 +1,5 @@
 # Styleguides en herkenbare componenten
-### Yolijn van de Kolk
+## Yolijn van de Kolk
 
 ***
 
