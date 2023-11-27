@@ -6,7 +6,7 @@ Het doel is om meer inzicht te geven in mijn eigen capiciteiten, en die van ande
 ## De gekozen medestudenten:
 
 1. Ronaldo: https://github.com/Ronabundy1/
-2. Robby: https://github.com/RobbyRisse/
+2. 
 
 
 ## 1. Ronaldo
