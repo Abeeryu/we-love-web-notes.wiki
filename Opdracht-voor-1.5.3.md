@@ -7,6 +7,7 @@ Het doel is om meer inzicht te geven in mijn eigen capiciteiten, en die van ande
 
 1. Ronaldo: https://github.com/Ronabundy1/
 2. Gita: https://github.com/gitazeinstra/
+3. 
 
 
 ## 1. Ronaldo
