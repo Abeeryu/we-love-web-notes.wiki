@@ -3,7 +3,7 @@
 Ik ga bij drie medestudenten die een andere opdrachtgever hebben rondkijken in code en documentatie en daarvan ga ik beschrijven wat heb ik geleerd.
 Het doel is om meer inzicht te geven in mijn eigen capiciteiten, en die van andere. Ik ga in de html, css en wiki kijken.
 
-## De gekozen medestudenten:
+## Wie heb ik gekozen:
 
 1. Ronaldo: https://github.com/Ronabundy1/
 2. Gita: https://github.com/gitazeinstra/
