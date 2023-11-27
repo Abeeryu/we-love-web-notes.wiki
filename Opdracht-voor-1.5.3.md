@@ -40,3 +40,5 @@ Ik heb gemerkt dat Ronaldo de media query aan het einde van de styles sheet gebr
 
 
 
+
+
