@@ -30,6 +30,14 @@ Ik heb gemerkt dat Ronaldo de media query aan het einde van de styles sheet gebr
 
 ### Documentatie (wiki):
 
+De wiki van Ronaldo is wel organized. Als je naar de (Home) pagina kijkt, dan kan zien hoe hij de development-lifecycle doet.
+Zelf doe ik dat ook, maar het verschill is dat Ronaldo hun gebruikt niet op orde ( Analyseren, ontwerpen, bouwen, integreren en testen).
+
+![Screenshot 2023-11-27 103858](https://github.com/Abeeryu/we-love-web-notes/assets/144008500/f12664f3-80f6-44cc-952a-e00c7ce86b90)
+
+Maar als je naar de kopjes kijkt, dan zie je dat hij geen heading gebruikt (h1,h2, h3). Dat vind ik niet netjes en goed voor de leesbaarheid.
+
+![Screenshot 2023-11-27 104434](https://github.com/Abeeryu/we-love-web-notes/assets/144008500/3b7cb624-c31c-487e-baed-a148db2170fc)
 
 
 
