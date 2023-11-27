@@ -6,7 +6,7 @@ Het doel is om meer inzicht te geven in mijn eigen capiciteiten, en die van ande
 ## De gekozen medestudenten:
 
 1. Ronaldo: https://github.com/Ronabundy1/
-2. 
+2. Gita: https://github.com/gitazeinstra/
 
 
 ## 1. Ronaldo
@@ -48,10 +48,42 @@ https://github.com/Ronabundy1/the-client-website/wiki
 https://github.com/Ronabundy1/the-client-website/wiki/Ontwerpen
 
 ***
-## 2. 
+
+## 2. Gita
 
 ### Html:
 
+De html van is heel gestructureerd, maar ik heb gemerkt dat hij in een paragraph gebruikt hij voor elke regel veel woorden.
+Hij moet 10-12 woorden gebruiken in elke regel, dat zorgt voor de leesbaarheid [Zie Voorbeeld](https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/index.html#L67-L78). Verder gebruikt hij enters tussen de kopjes, dat is wel duidelijker.
+Zelf gebruik ik altijd enters, dat vind ik overzichtelijker.
+
+### Css:
+
+Ik heb gemerkt dat Git een custom properties heeft hier gebruikt, en dat zorgt voor leesbaarheid en structure
+[Zie Voorbeeld](https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/styles/styles.css#L1-L66).
+Ik heb gezien dat hij {nth-of-type} gebruikt [Zie Voorbeeld](https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/styles/styles.css#L215-L217). Ik gebruik het zelf niet. Ik ga meer kijken en onderzoek maken over hoe ik hem kan gebruiken. Verder de css bestand is goed organized met custom properties en comments.
+
+### Documentatie (wiki):
+
+De wiki van Git ziet er nietjes uit. Alles is goed uitgelegd. Ik heb gemerkt bij de bouwen sectie dat hij veel informatie over hoe hij de website
+opgebouwd hefft vermeld, ook met codes. Zelf doe ik dat niet bij bouwen met zo'n detailes. Ik ga volgende keer proberen hetzelfde te doen
+[Zie Voorbeeld](https://github.com/gitazeinstra/the-client-website/wiki/%F0%9F%9B%A0%EF%B8%8F-Bouwen).
+
+### Bronnen:
+
+https://github.com/gitazeinstra/the-client-website/blob/main/index.html
+
+https://github.com/gitazeinstra/the-client-website/blob/main/styles/styles.css
+
+https://github.com/gitazeinstra/the-client-website/wiki
+
+https://github.com/gitazeinstra/the-client-website/wiki/%F0%9F%9B%A0%EF%B8%8F-Bouwen
+
+***
+
+## 3.
+
+### Html:
 
 
 ### Css:
@@ -63,8 +95,6 @@ https://github.com/Ronabundy1/the-client-website/wiki/Ontwerpen
 
 
 ### Bronnen:
-
-
 
 
 
