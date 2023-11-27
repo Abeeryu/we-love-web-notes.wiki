@@ -39,6 +39,17 @@ Maar als je naar de kopjes kijkt, dan zie je dat hij geen heading gebruikt (h1,h
 
 ![Screenshot 2023-11-27 104434](https://github.com/Abeeryu/we-love-web-notes/assets/144008500/3b7cb624-c31c-487e-baed-a148db2170fc)
 
+### Bronnen:
+
+https://github.com/Ronabundy1/the-client-website/blob/main/index.html
+https://github.com/Ronabundy1/the-client-website/wiki
+https://github.com/Ronabundy1/the-client-website/wiki/Ontwerpen
+
+***
+## 2. 
+
+
+
 
 
 
