@@ -119,6 +119,7 @@ https://github.com/RobbyRisse/the-client-website/wiki/The-Client-Website:-De-Hal
 
 ***
 
+## Wat ik bij andere niet veel gezien heb en ik doe het zelf:
 
 
 
