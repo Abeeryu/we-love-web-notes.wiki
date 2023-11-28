@@ -121,8 +121,12 @@ https://github.com/RobbyRisse/the-client-website/wiki/The-Client-Website:-De-Hal
 
 ## Wat ik bij andere niet veel gezien heb en ik doe het zelf:
 
+Ik heb gemerkt dat ik in de html meer articles gebruik in plaats van sections. Ik ga proberen om verschillende elementen te gebruiken
+in mijn werk. In dat manier kkan ik meer inzicht en ervaring krijge. Ik heb als bronnen een link naar mijn repo "the client website html bestand" toegevoegd.
 
+### Bronnen:
 
+https://github.com/Abeeryu/the-client-website/blob/main/index.html
 
 
 
