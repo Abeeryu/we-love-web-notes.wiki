@@ -7,7 +7,7 @@ Het doel is om meer inzicht te geven in mijn eigen capiciteiten, en die van ande
 
 1. Ronaldo: https://github.com/Ronabundy1/
 2. Gita: https://github.com/gitazeinstra/
-3. 
+3. Robby: https://github.com/RobbyRisse/
 
 
 ## 1. Ronaldo
@@ -42,6 +42,8 @@ Maar als je naar de kopjes kijkt, dan zie je dat hij geen heading gebruikt (h1,h
 
 ### Bronnen:
 
+https://github.com/Ronabundy1/the-client-website
+
 https://github.com/Ronabundy1/the-client-website/blob/main/index.html
 
 https://github.com/Ronabundy1/the-client-website/wiki
@@ -72,6 +74,8 @@ opgebouwd hefft vermeld, ook met codes. Zelf doe ik dat niet bij bouwen met zo'n
 
 ### Bronnen:
 
+https://github.com/gitazeinstra/the-client-website
+
 https://github.com/gitazeinstra/the-client-website/blob/main/index.html
 
 https://github.com/gitazeinstra/the-client-website/blob/main/styles/styles.css
@@ -82,20 +86,39 @@ https://github.com/gitazeinstra/the-client-website/wiki/%F0%9F%9B%A0%EF%B8%8F-Bo
 
 ***
 
-## 3.
+## 3. Robby
 
 ### Html:
 
+Zijn codes ziet en goed uit. Ik heb gemerkt dat hij Javascript in de html schrijft [Zie Voorbeeld](https://github.com/RobbyRisse/the-client-website/blob/d493017f49c909e8a0271a3a6520786b1d2ebadd/index.html#L39-L89). Het is wel beter om een aparte bestand daarvoor te maken.
+Ik heb ook gemerkt dat hij <section> gebruikt. Zelf gebruik ik alleen maar <article> [Zie Voorbeeld](https://github.com/RobbyRisse/the-client-website/blob/d493017f49c909e8a0271a3a6520786b1d2ebadd/index.html#L29-L38)Ik ga ook dat proberen om te gebruiken in mijn werk.
 
 ### Css:
 
-
+Ik heb bij de Css gemerkt dat hij een spatie moet gebruiken na de element [Zie Voorbeeld](https://github.com/RobbyRisse/the-client-website/blob/d493017f49c909e8a0271a3a6520786b1d2ebadd/styles/styles.css#L16-L23). Ook moet hij een witregeles gebruiken tussen de regels [Zie Voorbeeld](https://github.com/RobbyRisse/the-client-website/blob/d493017f49c909e8a0271a3a6520786b1d2ebadd/styles/styles.css#L32-L42).
+Nog meer hijmoet hier geen capital letters gebruiken [Zie Voorbeeld](https://github.com/RobbyRisse/the-client-website/blob/d493017f49c909e8a0271a3a6520786b1d2ebadd/styles/styles.css#L12-L14). Hier kan hij de code conventies gebruiken om de Css beter te schrijven. Ik doe dat zelf voor mijn styling bestand.
 
 ### Documentatie (wiki):
 
+Ik heb gemerkt dat hij alleen de bouwen section heb gedocumenteert, de rest deed hij niet.
 
+![Screenshot 2023-11-28 024836](https://github.com/Abeeryu/we-love-web-notes/assets/144008500/bcc8ffba-b7ad-4972-9fc5-a29638e02df5)
+
+Ook hij schrijft alles op een pagina ( development-lifecycle ). Zelf doe ik elke van hun op een aparte pagina, dat vind ik overzichtelijker
+[Zie Voorbeeld](https://github.com/RobbyRisse/the-client-website/wiki/The-Client-Website:-De-Hallen).
 
 ### Bronnen:
+
+https://github.com/RobbyRisse/the-client-website
+
+https://github.com/RobbyRisse/the-client-website/blob/main/index.html
+
+https://github.com/RobbyRisse/the-client-website/blob/main/styles/styles.css
+
+https://github.com/RobbyRisse/the-client-website/wiki/The-Client-Website:-De-Hallen
+
+***
+
 
 
 
