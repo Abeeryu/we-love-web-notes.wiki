@@ -14,7 +14,7 @@ Formulier twee of drie leervragen als uitgangpunt voor deze sprint?
 
 ## Teamcanvas en Projectboard:
 
-We hebben als eerste teamcanvas ingevuld en afspraken vasgesteld in [CONTRIBUTING.md](http://contributing.md/), daarna hebben we een projectboard gemaakt en eeb beetje ingevuld met afspraken en we gaan hem een bij een invullen.
+We hebben als eerste teamcanvas ingevuld en afspraken vasgesteld in [CONTRIBUTING.md](http://contributing.md/), daarna hebben we een projectboard gemaakt als issues en eeb beetje ingevuld met afspraken en we gaan hem een bij een invullen.
 
 We gaan nu elk ons eigen schets maken (mobile en browser) voor de squadpage, daarna op woensdag aan elkaar te laten zien en besluiten nemen over uiteindelijke ontwerp.
 
