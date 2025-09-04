@@ -29,3 +29,20 @@ We gaan nu elk ons eigen schets maken (mobile en browser) voor de squadpage, daa
 ### Alisa schets:
 
 <img width="618" height="677" alt="Screenshot 2025-09-04 022503" src="https://github.com/user-attachments/assets/5bc18828-006b-45f8-a69d-cbf7994c4d19" />
+
+We hebben besloten om het design van Alisa te gebruiken en ook een moodboard klaar gemaakt.
+
+<img width="1144" height="837" alt="Screenshot 2025-09-04 213601" src="https://github.com/user-attachments/assets/f0b080b7-60ba-4138-9d66-bd22c4b79e2e" />
+
+Later moesten we data ophalen vanuit Directus en tonen in je SvelteKit project, ook hebben we filter gebruikt in de data van Directus.
+
+T: We hebben het data verwerken in sveltekit en een overzichtspagina voor ons squad page gemaakt met alle studenten. Ook hebben we een detailpagina gemaakt, hier kan je de informatie van elke persoon zien. We hebben folders gemaakt voon onze routes omdat svelteKit op basis van folder based routing werkt.
+
+A: We hebben nu twee pagina's gemaakt en we gaan verder werken aan het design.
+
+
+Leervragen
+Zet de antwoorden in je learning journal.
+
+Welke verschillen merk je tussen het ophalen van data in Node+Liquid (jaar 1) en in Svelte+SvelteKit?
+Waar liep je vast, en hoe heb je dat opgelost?
