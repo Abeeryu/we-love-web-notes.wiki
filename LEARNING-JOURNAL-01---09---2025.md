@@ -18,6 +18,8 @@ We hebben als eerste teamcanvas ingevuld en afspraken vasgesteld in [CONTRIBUTIN
 
 We gaan nu elk ons eigen schets maken (mobile en browser) voor de squadpage, daarna op woensdag aan elkaar te laten zien en besluiten nemen over uiteindelijke ontwerp.
 
+## 03 - 09 - 2025
+
 ## Schetsen:
 
 ### Mijn schets:
@@ -34,15 +36,44 @@ We hebben besloten om het design van Alisa te gebruiken en ook een moodboard kla
 
 <img width="1144" height="837" alt="Screenshot 2025-09-04 213601" src="https://github.com/user-attachments/assets/f0b080b7-60ba-4138-9d66-bd22c4b79e2e" />
 
-Later moesten we data ophalen vanuit Directus en tonen in je SvelteKit project, ook hebben we filter gebruikt in de data van Directus.
+We beginnen met live code rendering , daarna hebben we wat we hebben geleerd in ons squad page verwerkt. We moesten data ophalen vanuit Directus en tonen in ons SvelteKit project, ook hebben we filter gebruiken in de data van Directus.
 
-T: We hebben het data verwerken in sveltekit en een overzichtspagina voor ons squad page gemaakt met alle studenten. Ook hebben we een detailpagina gemaakt, hier kan je de informatie van elke persoon zien. We hebben folders gemaakt voon onze routes omdat svelteKit op basis van folder based routing werkt.
+We hebben de data verwerken in sveltekit en een overzichtspagina voor ons squad page gemaakt met alle studenten. Ook hebben we een detailpagina gemaakt, hier kan je de informatie van elke persoon zien. We hebben folders gemaakt voon onze routes omdat svelteKit op basis van folder based routing werkt.
 
-A: We hebben nu twee pagina's gemaakt en we gaan verder werken aan het design.
+Nu hebben we twee pagina's gemaakt en we gaan verder werken aan het design.
+
+## Leervragen
+
+1. Welke verschillen merk je tussen het ophalen van data in Node+Liquid (jaar 1) en in Svelte+SvelteKit?
+
+SvelteKit werkt op basis van folder based routing. Dus al je routes zitten in 'mappen' (folders). De GET en POST requests worden onder water afgehandeld. Elke route heeft een o.a. een server en component (view) bestand. Data kan worden geimporteerd in de view van het component (data kan server-side of client-side opgehaald worden via load.
+
+In Node+Liquid pagina’s zijn meestal templates met placeholders voor data. We gebruiken voor routes Express: app.get('/pagina', ...)).
+Data wordt op de server opgehaald voor renderen.
+
+SvelteKit: dynamisch, reactief, en flexibeler voor moderne webapps.
+
+Node+Liquid: statisch en server-georiënteerd, 
 
 
-Leervragen
-Zet de antwoorden in je learning journal.
+**2. Waar liep je vast, en hoe heb je dat opgelost?  (LATER)**
 
-Welke verschillen merk je tussen het ophalen van data in Node+Liquid (jaar 1) en in Svelte+SvelteKit?
-Waar liep je vast, en hoe heb je dat opgelost?
+
+
+## 05 - 09 - 2025
+
+We hebben vandaag een kennismakingsgesprekken als groepjes met Dorien gehad. Vanaf volgende week gaan ze het een bij een doen.
+Daarna gaan we de code-design review zelfstandig doen. We moeten feedback vragen aan klassgenoten naar onze werkende website en het figma design. Elke student moet aan twee andere teams feedback geven en minimaal drie issues per team achter laten op de repository (dus minimaal zes issues per student!).
+
+Later in de middag hebben we mini-expo. We gaan de eerste jaar feedback geven op hun visitekaartje en we gaan ons squad pagina aan hun laten zien. Na de expo gaan we een kennismakingsborrel houden waar we ons toekomstige mentee's alvast kunnen ontmoeten.
+
+## Leervragen
+
+1. Hoe bereid je een degelijke feedbacksessie voor?
+
+2. Hoe geef je jouw feedback?
+
+3. Hoe verwerk je ontvangen feedback?
+
+
+
