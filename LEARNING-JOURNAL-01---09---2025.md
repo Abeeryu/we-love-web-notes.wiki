@@ -62,6 +62,12 @@ Node+Liquid: statisch en server-georiënteerd,
 
 ## 05 - 09 - 2025
 
+We hebben 2 versie van de het ontwerp gemaakt. En een beetje de taken verdelen.
+
+<img width="896" height="559" alt="Screenshot 2025-09-05 111325" src="https://github.com/user-attachments/assets/2cf850dd-8e49-4ab8-94ae-9374f5add0dc" />
+
+Ik ga de details pagina doen met de searchbar en scroll down functie van overzichtpagina doen.
+
 We hebben vandaag een kennismakingsgesprekken als groepjes met Dorien gehad. Vanaf volgende week gaan ze het een bij een doen.
 Daarna gaan we de code-design review zelfstandig doen. We moeten feedback vragen aan klassgenoten naar onze werkende website en het figma design. Elke student moet aan twee andere teams feedback geven en minimaal drie issues per team achter laten op de repository (dus minimaal zes issues per student!).
 
