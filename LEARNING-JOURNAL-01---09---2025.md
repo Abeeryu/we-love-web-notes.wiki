@@ -83,3 +83,12 @@ Later in de middag hebben we mini-expo. We gaan de eerste jaar feedback geven op
 
 
 
+## 08/09/2025
+
+We hebben het vaandag over transitions en animaties.
+
+
+
+
+
+
