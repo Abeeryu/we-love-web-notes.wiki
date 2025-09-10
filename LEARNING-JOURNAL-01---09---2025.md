@@ -87,8 +87,39 @@ Later in de middag hebben we mini-expo. We gaan de eerste jaar feedback geven op
 
 We hebben het vaandag over transitions en animaties.
 
+Loading en view transitions.
 
+## Opdracht: 
 
+verzamel inspiratie in Figma voor elk soort animatie.
 
+https://www.figma.com/design/z6f8deknVfTrfKuwcA34z4/Squadpage-FDND?node-id=0-1&t=zaQ0Kz2EGV7GNVW8-1
+
+<img width="1015" height="800" alt="Screenshot 2025-09-10 160038" src="https://github.com/user-attachments/assets/192013ce-a927-4bfb-984c-97c2cec833b4" />
+
+Keyframes
+Met keyframes geef je elementen start styling om ze te verbergen, bijvoorbeeld met transform en opacity.
+
+Gebruik classes voor animaties doe je wil hergebruiken, zo houd je animatie code DRY.
+Gebruik delays (stagger animatie) om je animaties als een waterval af te laten spelen.
+View transitions
+animeren tussen twee states
+snapshots
+de "root"
+werken op basis van keyframes
+dev tools -> drie punten -> more tools -> animations
+
+::view-transition pseudoelement.
+
+Je kan view-transition ook naam geven (view-transitions-name style="--vt: image-1" of dan "image-2")
+
+Javascript:
+
+if (document.startViewTransition) {
+
+of browser dat ondesteund
+
+Voorbeeld van naamgeving:
+.animation-fade-in--up
 
 
