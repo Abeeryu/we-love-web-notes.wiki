@@ -53,12 +53,7 @@ Data wordt op de server opgehaald voor renderen.
 
 SvelteKit: dynamisch, reactief, en flexibeler voor moderne webapps.
 
-Node+Liquid: statisch en server-georiënteerd, 
-
-
-**2. Waar liep je vast, en hoe heb je dat opgelost?  (LATER)**
-
-
+Node+Liquid: statisch en server-georiënteerd.
 
 ## 05 - 09 - 2025
 
@@ -73,15 +68,13 @@ Daarna gaan we de code-design review zelfstandig doen. We moeten feedback vragen
 
 Later in de middag hebben we mini-expo. We gaan de eerste jaar feedback geven op hun visitekaartje en we gaan ons squad pagina aan hun laten zien. Na de expo gaan we een kennismakingsborrel houden waar we ons toekomstige mentee's alvast kunnen ontmoeten.
 
-## Leervragen
+## 05/09/2025
 
-1. Hoe bereid je een degelijke feedbacksessie voor?
+Zelfstandig code en design review.
 
-2. Hoe geef je jouw feedback?
+## Opdracht:
 
-3. Hoe verwerk je ontvangen feedback?
-
-
+https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/code-design-review-week-1.md
 
 ## 08/09/2025
 
@@ -192,9 +185,6 @@ Must have
 Should have
 Could have
 Won’t have (this time)
-
-
-
 
 
 
