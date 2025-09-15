@@ -35,3 +35,27 @@ Korte intro en daarna ca 90 a 120 minuten oefenen/experimenteren (dan heb je daa
  
 Grid Garden
 A game for learning CSS grid layout
+
+
+
+
+## CSS challenge 2 - 🐛 transforms en transitions - even aanmelden
+Komende dinsdag CSS challenge 1.
+ 
+Datum: dinsdag 16 sep - start om 9:30 uur (duur ca 2 uur)
+Onderwerp van de week: Transforms en Transitions
+Niveau: Starters tot Wizards
+ 
+mvg
+Sanne.
+ 
+ 
+Elke dinsdagochtend een CSS challenge
+Elke dinsdag gaan we oefenen met CSS - we starten met een korte uitleg en gaan daarna oefeningen maken. Elke dinsdag een nieuw onderwerp. Daarna de opgedane kennis natuurlijk toepassen in de leertaken en je blog.
+ 
+Transform en transitions
+Met transform kun je elementen verplaatsen, draaien, groter/kleiner maken en scheef trekken. En dat kun je dan ook nog allemaal combineren. Met transitions kun je transforms animeren. En dan zijn er ook nog 3D transforms.
+ 
+Transforms en transitions zijn een mooi middel om bijv. feed forward, feedback, levendigheid en delight aan je sites toe te voegen - superhandig om die in je vingers te hebben.
+
+ 
