@@ -188,3 +188,29 @@ Won’t have (this time)
 
 
 
+## 12-09-2025
+
+We hebben een we love web session gehad van Tolga Doganer over wat heb hij voor projecten in de fdnd gedaan, wat hij deed na de afstuderedn en heb hij een een baan gevonden en hoe.
+
+Later hebben we code en design review met een andere team gedaan.
+
+## 15-09-2025
+
+We hebben informatie over de herkansing van de eerste jaar ontvangen van Koop.
+
+Later behinnen we met Components.
+
+https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/components.md#doel-van-de-opdracht
+
+## Components
+Over Sveltekit principes en het hergebruiken van herhaalde stukken code in layouts, componenten en utilities.
+
+## Doel van de opdracht
+1. Je snapt **file-based routing** en kunt dit toepassen in het project
+2. Je kunt werken met **+layout.svelte**
+3. Je kunt gegevens inladen met de Directus SDK in **load functions**
+4. Je kunt werken de lib en deelt code op in **componenten** (en utilities?)
+5. Je hebt een keer iets gehoord over **runes in Svelte**
+6. Je hebt de** reactivity hack** in werking gezien en kunt die copy-pasten als dat nodig is
+7. Je hebt een voorbeeld gezien van werken met gebruikersdata dmv. **forms en actions**
+
