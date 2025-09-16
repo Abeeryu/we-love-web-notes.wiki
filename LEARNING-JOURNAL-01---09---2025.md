@@ -57,6 +57,8 @@ Node+Liquid: statisch en server-georiënteerd.
 
 ## 05 - 09 - 2025
 
+Zelfstandig code en design review.
+
 We hebben 2 versie van de het ontwerp gemaakt. En een beetje de taken verdelen.
 
 <img width="896" height="559" alt="Screenshot 2025-09-05 111325" src="https://github.com/user-attachments/assets/2cf850dd-8e49-4ab8-94ae-9374f5add0dc" />
@@ -67,10 +69,6 @@ We hebben vandaag een kennismakingsgesprekken als groepjes met Dorien gehad. Van
 Daarna gaan we de code-design review zelfstandig doen. We moeten feedback vragen aan klassgenoten naar onze werkende website en het figma design. Elke student moet aan twee andere teams feedback geven en minimaal drie issues per team achter laten op de repository (dus minimaal zes issues per student!).
 
 Later in de middag hebben we mini-expo. We gaan de eerste jaar feedback geven op hun visitekaartje en we gaan ons squad pagina aan hun laten zien. Na de expo gaan we een kennismakingsborrel houden waar we ons toekomstige mentee's alvast kunnen ontmoeten.
-
-## 05/09/2025
-
-Zelfstandig code en design review.
 
 ## Opdracht:
 
