@@ -201,6 +201,7 @@ Later behinnen we met Components.
 https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/components.md#doel-van-de-opdracht
 
 ## Components
+
 Over Sveltekit principes en het hergebruiken van herhaalde stukken code in layouts, componenten en utilities.
 
 ## Doel van de opdracht
@@ -212,3 +213,192 @@ Over Sveltekit principes en het hergebruiken van herhaalde stukken code in layou
 6. Je hebt de** reactivity hack** in werking gezien en kunt die copy-pasten als dat nodig is
 7. Je hebt een voorbeeld gezien van werken met gebruikersdata dmv. **forms en actions**
 
+We hebben tutorial gevolgen over news.fdnd.nl
+
+
+1. **file-based routing**
+
+uuid slope route - je krijgt dit als parameter
+auth - autenticatie route
+
+Je kan route maken:
+maak een map, daarna maake een bestaand in - +page.svelte
+
+2. **+layout.svelte**
+
+
+Layout is een sjablon voor alle svelte. Hier staat alles wat in alle paginas moet zijn.
+
+<script> import '$lib/assets/style.css' import { Logo } from ' $lib ' * * * andere imports etc * * * let { children, data } = $props( ) </script>
+svelte:head
+Wat hier staat wordt in head van alle route files gezet
+in app.html - %sveltekit.head%
+
+In app.html -
+
+%sveltekit.body%
+" {@render children?.()} Layout.svelte geldt voor alle mapjes in dezelfde mapje.
+Load functions
+https://www.npmjs.com/package/@directus/sdk
+
+**Working with components**
+
+Begin altijd met hoofdletter, anders gaat het niet werken.
+
+Components belangrijk om code niet te herhalen.
+Recursive componenten - nested component dat zichzelf importeert.
+
+Componenten in assets
+
+Als je SVG’s in assets plaatst in plaats van als gewone afbeelding, kun je de CSS ervan makkelijker aanpassen (zoals kleur en grootte).
+
+Je kunt ook JavaScript toevoegen aan de SVG.
+
+Hierdoor krijg je veel meer mogelijkheden om SVG’s direct binnen je Svelte-component te gebruiken.
+
+Bovendien ziet de SVG er netter en overzichtelijker uit in de HTML.
+
+**Runes**
+
+$props → rune die de eigenschappen (properties) van een component bevat.
+
+$state → rune voor een reactieve state; de variabele verandert automatisch mee wanneer de waarde wordt aangepast.
+
+$effect → functie die wordt uitgevoerd telkens wanneer $state verandert, zodat de state ook echt reageert.
+
+$bindable → maakt het mogelijk om een eigenschap van een child-component te koppelen aan de parent; een wijziging in het kind wordt direct doorgevoerd in de ouder.
+
+$host → wordt gebruikt om custom events te versturen, bijvoorbeeld bij een klik op een knop in een formulier, zodat de afhandeling elders in je project kan gebeuren.
+
+**Reactivity**
+
+Reply gebruiken
+
+Let Replayto = $state (link.comments.find(comment => comment.id = data.replayto))
+$effect ((
+
+zonder $effect gaat replay niet werken.
+
+**Forms and Actions**
+
+Dit komt later.
+
+### Opdracht 1
+
+opdracht 1: https://github.com/aliceafanasieva/your-tribe-for-life-squad-page/issues/57
+
+### Opdracht 2
+
+opdracht 2: https://github.com/aliceafanasieva/your-tribe-for-life-squad-page/issues/59
+
+## Leervragen
+
+1. Wat zijn sveltekit layouts en hoe kan je die toepassen in een web project?
+
+Layouts zijn sjablonen die gedeeld worden door meerdere pagina’s in je SvelteKit-project.
+
+Ze zorgen ervoor dat je niet steeds dezelfde structuur hoeft te herhalen.
+
+Voorbeeld: een navigatiebalk of footer die op elke pagina hetzelfde is.
+
+👉 Toepassing in een project:
+
+Je maakt een bestand +layout.svelte in een map.
+
+Alles wat je hierin schrijft (bv. <nav>, <footer>) wordt automatisch rond de inhoud van de child-pagina’s geplaatst.
+
+<!-- src/routes/+layout.svelte -->
+<nav>🌐 Navigatie</nav>
+<slot /> <!-- hier wordt de child-pagina getoond -->
+<footer>© 2025 Mijn Project</footer>
+
+2. Wat zijn componenten en hoe kan je die toepassen in een web project?
+
+Een component is een herbruikbaar blok code (HTML, CSS, JS) dat je één keer schrijft en overal kunt gebruiken.
+
+Denk aan een button, kaart, of formulier-veld.
+
+👉 Toepassing in een project:
+
+Je maakt een bestand Button.svelte.
+
+Je hergebruikt het waar je maar wilt:
+
+<!-- Button.svelte -->
+<button class="primary">{text}</button>
+
+<script>
+  export let text = "Klik hier";
+</script>
+
+<!-- Gebruik in een pagina -->
+<Button text="Opslaan" />
+<Button text="Annuleren" />
+
+3. Kies een van de principes: file-based routing, load functions, runes (reactivity hack) of forms en actions. Leg uit hoe je het gekozen principe kunt toepassen in een web project.
+
+SvelteKit gebruikt bestandsnamen om automatisch routes (pagina’s) te maken.
+
+👉 Hoe werkt het?
+
+Een bestand src/routes/about/+page.svelte wordt automatisch bereikbaar op /about.
+
+Een bestand src/routes/blog/[id]/+page.svelte maakt een dynamic route → /blog/1, /blog/2, enz.
+
+👉 Toepassing in een project:
+Stel je maakt een portfolio:
+
+src/routes/
+ ├─ +page.svelte          → Homepagina (/)
+ ├─ about/+page.svelte    → Over mij (/about)
+ └─ projects/[id]/+page.svelte → Projectdetails (/projects/1)
+
+Hierdoor hoef je geen aparte router in te stellen — SvelteKit regelt alles voor je.
+
+Load functions
+
+Een load functie haalt data op voordat een pagina rendert.
+
+Handig voor API-calls, database of parameters uit de URL.
+
+👉 Voorbeeld: projectdetail ophalen uit API
+
+<!-- src/routes/projects/[id]/+page.svelte -->
+<script>
+  export let data;
+</script>
+
+<h1>{data.project.title}</h1>
+<p>{data.project.description}</p>
+
+<!-- src/routes/projects/[id]/+page.js -->
+export async function load({ params, fetch }) {
+  const res = await fetch(`/api/projects/${params.id}`);
+  const project = await res.json();
+  return { project };
+}
+
+
+➡️ Bij het openen van /projects/1 wordt automatisch het juiste project geladen.
+
+🔹 Runes (reactivity hack)
+
+Runes zijn speciale SvelteKit hulpfuncties voor reactiviteit.
+
+Bijvoorbeeld $state, $props, $effect.\
+Ze zorgen dat variabelen automatisch meeveranderen als de state verandert.
+
+👉 Voorbeeld: teller met $state
+
+<script>
+  let count = $state(0);
+
+  function increment() {
+    count++;
+  }
+</script>
+
+<button on:click={increment}>Klik: {count}</button>
+
+
+➡️ Elke keer dat je klikt, wordt count direct geüpdatet in de UI.
