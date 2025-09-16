@@ -39,7 +39,7 @@ A game for learning CSS grid layout
 
 
 
-## CSS challenge 2 - 🐛 transforms en transitions - even aanmelden
+## CSS challenge 2 - 🐛 transforms en transitions
 Komende dinsdag CSS challenge 1.
  
 Datum: dinsdag 16 sep - start om 9:30 uur (duur ca 2 uur)
